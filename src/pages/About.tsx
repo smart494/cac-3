@@ -8,6 +8,10 @@ import Image from "@/assets/8.jpeg"
 import pastorImage from "@/assets/_MG_5561.jpg"
 import associatePastorImage from "@/assets/_MG_5567.jpg"
 import deaconAsanteImage from "@/assets/13.jpg"
+import revSethImage from "@/assets/653095672_122209342274563087_5467309530285769182_n.jpg"
+import elderNewloveImage from "@/assets/15.jpg"
+import emmanuelImage from "@/assets/14.jpg"
+
 
 
 
@@ -60,11 +64,34 @@ const leaders = [
     image: deaconAsanteImage,
   },
   {
-    name: "Deaconess Martha Boateng",
-    role: "Women's Leader",
+    name: "REV SETH FRIMPONG AGYEKUM",
+    role: "General Overseer/Head Pastor",
+    image: revSethImage,
+  },
+  {
+    name: "Elder John Appiah",
+    role: "Youth Pastor",
     image: Image,
   },
+  {
+    name: "Deaconess Sarah Osei",
+    role: "Children's Ministry",
+    image: Image,
+  },
+  {
+    name: "Emmanuel Mensah",
+    role: "Music Director",
+    image: emmanuelImage,
+  },
+  {
+    name: "ELDER NEWLOVE OHENE SAME",
+    role: "PRESIDING ELDER",
+    image: elderNewloveImage,
+  },
 ];
+
+// Duplicate the array for infinite scrolling effect
+const slidingLeaders = [...leaders, ...leaders];
 
 const beliefs = [
   "We believe in one God, eternally existent in three persons: Father, Son, and Holy Spirit.",
@@ -321,32 +348,30 @@ export default function AboutPage() {
               </h2>
             </motion.div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-              {leaders.map((leader, index) => (
-                <motion.div
-                  key={leader.name}
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
-                  className="group bg-card rounded-2xl overflow-hidden border border-border/50 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 text-center"
-                >
-                  <div className="aspect-square overflow-hidden relative">
-                    <img
-                      src={leader.image}
-                      alt={leader.name}
-                      className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-in-out"
-                    />
-                    <div className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative overflow-hidden w-full py-4 -mx-4 px-4">
+              <div className="flex gap-8 w-max animate-scroll hover:[animation-play-state:paused]">
+                {slidingLeaders.map((leader, index) => (
+                  <div
+                    key={`${leader.name}-${index}`}
+                    className="group bg-card rounded-2xl overflow-hidden border border-border/50 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 text-center w-[280px] shrink-0"
+                  >
+                    <div className="aspect-square overflow-hidden relative">
+                      <img
+                        src={leader.image}
+                        alt={leader.name}
+                        className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-in-out"
+                      />
+                      <div className="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    </div>
+                    <div className="p-5">
+                      <h3 className="font-serif font-semibold text-lg text-foreground whitespace-normal">
+                        {leader.name}
+                      </h3>
+                      <p className="text-church-red text-sm">{leader.role}</p>
+                    </div>
                   </div>
-                  <div className="p-5">
-                    <h3 className="font-serif font-semibold text-lg text-foreground">
-                      {leader.name}
-                    </h3>
-                    <p className="text-church-red text-sm">{leader.role}</p>
-                  </div>
-                </motion.div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </section>

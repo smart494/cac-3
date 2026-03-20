@@ -28,16 +28,16 @@ const ministries = [
     icon: BookOpen,
   },
   {
-    id: "evangelism",
-    name: "Evangelism",
-    description: "Spreading the Gospel to all nations",
-    icon: Globe,
-  },
-  {
     id: "media",
     name: "Media Team",
     description: "Reaching the world through technology",
     icon: Mic,
+  },
+  {
+    id: "music",
+    name: "Music Ministry",
+    description: "Leading worship through music and song",
+    icon: Music,
   },
 ];
 
