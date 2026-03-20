@@ -20,7 +20,7 @@ const navLinks = [
   { name: "Events", path: "/events" },
   { name: "Ministries", path: "/ministries" },
   { name: "Prayer", path: "/prayer" },
-  { name: "Give", path: "/give" },
+  { name: "Blog", path: "/blog" },
   { name: "Contact", path: "/contact" },
 ];
 
@@ -58,17 +58,17 @@ export function Navbar() {
       }`}
     >
       <div className="container mx-auto px-6">
-        <nav className="flex items-center justify-between h-20">
+        <nav className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
             <img 
               src={churchLogo} 
               alt="Christ Apostolic Church International" 
-              className="h-10 w-10 lg:h-12 lg:w-12 object-contain"
+              className="h-8 w-8 lg:h-10 lg:w-10 object-contain"
             />
             <div className={`hidden sm:flex flex-col justify-center transition-colors duration-300 ${isScrolled ? "text-foreground" : "text-white"}`}>
-              <span className="font-serif font-bold text-sm lg:text-base leading-none mb-0.5">Christ Apostolic Church</span>
-              <span className="text-[10px] lg:text-[11px] font-medium opacity-90 leading-none">International Bubiashie Central</span>
+              <span className="font-serif font-bold text-xs lg:text-sm leading-none mb-0.5">Christ Apostolic Church</span>
+              <span className="text-[9px] lg:text-[10px] font-medium opacity-90 leading-none">International Bubiashie Central</span>
             </div>
           </Link>
 
@@ -134,10 +134,12 @@ export function Navbar() {
               {theme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </button>
 
+
+
             {/* CTA Button */}
             <div className="hidden lg:block">
-              <Button className="bg-gradient-red text-white hover:opacity-90 transition-opacity" asChild>
-                <Link to="/give">Donate</Link>
+              <Button className="bg-gradient-red text-white hover:opacity-90 transition-opacity px-6" asChild>
+                <Link to="/give">Give</Link>
               </Button>
             </div>
 
@@ -201,9 +203,10 @@ export function Navbar() {
                   )}
                 </div>
               ))}
-              <div className="pt-4 mt-4 border-t border-border">
-                <Button variant="gold" className="w-full" asChild>
-                  <Link to="/give">Donate</Link>
+
+              <div className="pt-4 mt-4 border-t border-border flex flex-col gap-3">
+                <Button variant="gold" className="w-full bg-gradient-red text-white" asChild>
+                  <Link to="/give">Give</Link>
                 </Button>
               </div>
             </div>

@@ -145,13 +145,13 @@ export default function EventsPage() {
                 Subscribe to our newsletter to receive updates about upcoming events, 
                 programs, and special announcements.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch max-w-md mx-auto px-4">
                 <input
                   type="email"
                   placeholder="Enter your email"
-                  className="flex-1 px-2 py-3 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-church-gold"
+                  className="flex-1 h-12 text-center bg-white border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-church-gold text-foreground placeholder:text-muted-foreground"
                 />
-                <Button className="bg-gradient-red text-white hover:opacity-90 transition-opacity">Subscribe</Button>
+                <Button className="h-12 px-8 bg-church-red text-white hover:bg-church-red/90 transition-all font-bold">Subscribe</Button>
               </div>
             </div>
           </div>

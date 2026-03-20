@@ -8,7 +8,7 @@ const quickLinks = [
   { name: "Events", path: "/events" },
   { name: "Ministries", path: "/ministries" },
   { name: "Prayer Request", path: "/prayer" },
-  { name: "Give", path: "/give" },
+  { name: "Our Blog", path: "/blog" },
 ];
 
 const ministries = [

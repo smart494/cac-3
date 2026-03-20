@@ -60,12 +60,12 @@ export default function GivePage() {
               className="max-w-3xl mx-auto text-center"
             >
               <span className="inline-block px-4 py-1.5 bg-white/10 text-white rounded-full text-sm font-medium mb-4">
-                Give Online
+                Support Our Mission
               </span>
               <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
                 Partner with Us in Kingdom Work
               </h1>
-              <p className="text-white/80 text-sm leading-tight text-justify max-w-2xl mx-auto">
+              <p className="text-white/80 text-sm leading-tight text-center max-w-2xl mx-auto">
                 Your generous giving enables us to spread the Gospel, support missions, 
                 and transform lives. Every gift makes a difference.
               </p>
@@ -109,7 +109,6 @@ export default function GivePage() {
                   className="bg-card border border-border rounded-3xl p-8 sm:p-12 shadow-card"
                 >
                   <form onSubmit={handleSubmit} className="space-y-8">
-                    {/* Giving Type */}
                     <div>
                       <h3 className="font-serif text-xl font-bold text-foreground mb-4">
                         Select Giving Type
@@ -136,7 +135,6 @@ export default function GivePage() {
                       </div>
                     </div>
 
-                    {/* Amount */}
                     <div>
                       <h3 className="font-serif text-xl font-bold text-foreground mb-4">
                         Enter Amount (GHS)
@@ -149,7 +147,7 @@ export default function GivePage() {
                             onClick={() => setAmount(preset)}
                             className={`px-6 py-3 rounded-lg font-semibold transition-all ${
                               amount === preset
-                                ? "bg-church-gold/50 text-white"
+                                ? "bg-church-gold/50 text-white shadow-sm"
                                 : "bg-muted text-muted-foreground hover:bg-muted/80"
                             }`}
                           >
@@ -172,7 +170,6 @@ export default function GivePage() {
                       </div>
                     </div>
 
-                    {/* Payment Method */}
                     <div>
                       <h3 className="font-serif text-xl font-bold text-foreground mb-4">
                         Payment Method
@@ -198,56 +195,12 @@ export default function GivePage() {
                       </div>
                     </div>
 
-                    {/* Submit */}
-                    <Button type="submit" size="xl" className="w-full bg-gradient-red text-white hover:opacity-90 font-semibold">
+                    <Button type="submit" size="xl" className="w-full bg-gradient-red text-white hover:opacity-90 font-bold shadow-lg">
                       Give ₵{amount || "0"}
                     </Button>
-
-                    <p className="text-center text-sm text-muted-foreground">
-                      Your transaction is secure and encrypted.
-                    </p>
                   </form>
                 </motion.div>
               )}
-            </div>
-          </div>
-        </section>
-
-        {/* Scripture */}
-        <section className="py-16 bg-background">
-          <div className="container mx-auto px-6 text-center">
-            <blockquote className="max-w-2xl mx-auto">
-              <p className="font-serif text-2xl text-foreground italic mb-4">
-                "Each of you should give what you have decided in your heart to give, 
-                not reluctantly or under compulsion, for God loves a cheerful giver."
-              </p>
-              <cite className="text-church-red font-medium">— 2 Corinthians 9:7</cite>
-            </blockquote>
-          </div>
-        </section>
-
-        {/* Bank Details */}
-        <section className="py-16 bg-church-cream relative">
-          <div className="absolute inset-0">
-              <img
-                src={heroImage}
-                alt="Church sanctuary"
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-hero-overlay" />
-            </div>
-          <div className="container mx-auto px-6 relative">
-            <div className="group max-w-xl mx-auto bg-card border border-border rounded-2xl p-8 shadow-[0_3px_10px_rgba(0,0,0,0.08)] hover:!shadow-[0_20px_40px_rgba(0,0,0,0.1)] hover:!-translate-y-[3px] hover:scale-[1.005] transition-all duration-300 text-center relative z-10">
-              <Building className="w-12 h-12 text-church-red mx-auto mb-4 transition-all duration-300 group-hover:scale-105 group-hover:-translate-y-0.5" />
-              <h3 className="font-serif text-xl font-bold text-foreground mb-4 group-hover:text-church-red transition-colors">
-                Bank Transfer Details
-              </h3>
-              <div className="space-y-2 text-muted-foreground">
-                <p><strong>Bank:</strong> Ghana Commercial Bank</p>
-                <p><strong>Account Name:</strong> Christ Apostolic Church International</p>
-                <p><strong>Account Number:</strong> XXXX-XXXX-XXXX</p>
-                <p><strong>Branch:</strong> Bubiashie</p>
-              </div>
             </div>
           </div>
         </section>

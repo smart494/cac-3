@@ -19,10 +19,10 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ["Montserrat", "sans-serif"], // Hero, H1-H6, quotes
-        body: ["Montserrat", "sans-serif"], // Paragraphs, nav, buttons
+        heading: ["Poppins", "Montserrat", "sans-serif"], 
+        body: ["Montserrat", "sans-serif"],
         sans: ["Montserrat", "sans-serif"],
-        serif: ["Montserrat", "sans-serif"],
+        serif: ["Poppins", "Montserrat", "sans-serif"],
       },
       fontSize: {
         hero: ["4rem", { lineHeight: "1.1", fontWeight: "700" }], // Hero H1
