@@ -3,7 +3,7 @@ import { useRef, useEffect } from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Users, Target, Heart, BookOpen, Church, Flame, Globe, Star } from "lucide-react";
-import heroImage from "@/assets/11.jpeg";
+import heroImage from "@/assets/516146505_122170451588563087_8088452427971609050_n.jpg";
 import Image from "@/assets/8.jpeg"
 import pastorImage from "@/assets/_MG_5561.jpg"
 import associatePastorImage from "@/assets/_MG_5567.jpg"

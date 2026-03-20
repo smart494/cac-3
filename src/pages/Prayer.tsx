@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import heroImage from "@/assets/8.jpeg";
+import heroImage from "@/assets/514032381_122169086210563087_2234518162042499617_n.jpg";
 import heroImage2 from "@/assets/10.jpeg";
 
 const testimonies = [

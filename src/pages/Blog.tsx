@@ -5,7 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Search, Calendar, User, ArrowRight, Tag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import heroImage from "@/assets/hero-church.jpg";
+import heroImage from "@/assets/508388336_122166826250563087_1691714361936631181_n.jpg";
 import prayerImage from "@/assets/7.jpeg";
 import youthImage from "@/assets/4.jpeg";
 
