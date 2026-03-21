@@ -5,9 +5,10 @@ import { Footer } from "@/components/layout/Footer";
 import { Search, Calendar, User, ArrowRight, Tag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import heroImage from "@/assets/508427153_122166829214563087_6569649847452224212_n.jpg";
+import heroImage from "@/assets/649416000_122208445154563087_2317423105924190548_n.jpg";
 import prayerImage from "@/assets/7.jpeg";
 import youthImage from "@/assets/4.jpeg";
+import conventionImage from "@/assets/619910776_122202868574563087_1389364340991551083_n.jpg";
 
 
 
@@ -28,7 +29,7 @@ const blogPosts = [
     author: "Elder Grace Owusu",
     date: "Jan 12, 2026",
     category: "Church News",
-    image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800",
+    image: conventionImage,
   },
   {
     id: 3,
