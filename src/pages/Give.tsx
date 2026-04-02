@@ -6,7 +6,7 @@ import { Heart, Gift, CreditCard, Smartphone, Building, CheckCircle } from "luci
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
-import heroImage from "@/assets/hero-church.jpg";
+import newGiveImage from "@/assets/651174024_122209341152563087_7719164162750950942_n.jpg";
 
 const givingTypes = [
   { id: "tithe", label: "Tithe", icon: Heart, description: "Honor God with your firstfruits" },
@@ -47,7 +47,7 @@ export default function GivePage() {
         <section className="pt-32 pb-20 bg-gradient-holy text-white relative">
           <div className="absolute inset-0">
             <img
-              src={heroImage}
+              src={newGiveImage}
               alt="Church sanctuary"
               className="w-full h-full object-cover"
             />
