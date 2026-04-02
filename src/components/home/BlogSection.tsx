@@ -3,6 +3,9 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Calendar, User } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import prayerImage from "@/assets/7.jpeg";
+import blogImage from "@/assets/656362344_122211211874563087_4196795322582703577_n.jpg";
+import conventionImage from "@/assets/619910776_122202868574563087_1389364340991551083_n.jpg";
+import newPrayerImage from "@/assets/630504160_122204748572563087_4954276977637673474_n.jpg";
 
 
 const featuredPosts = [
@@ -13,7 +16,7 @@ const featuredPosts = [
     author: "Pastor James Mensah",
     date: "Jan 15, 2026",
     category: "Inspiration",
-    image: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&q=80&w=800",
+    image: blogImage,
   },
   {
     id: 2,
@@ -22,7 +25,7 @@ const featuredPosts = [
     author: "Elder Grace Owusu",
     date: "Jan 12, 2026",
     category: "Church News",
-    image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800",
+    image: conventionImage,
   },
   {
     id: 3,
@@ -31,7 +34,7 @@ const featuredPosts = [
     author: "Deacon Samuel Asante",
     date: "Jan 08, 2026",
     category: "Testimony",
-    image: prayerImage,
+    image: newPrayerImage,
   },
 ];
 

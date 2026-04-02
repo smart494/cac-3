@@ -12,6 +12,7 @@ import conventionImage from "@/assets/619910776_122202868574563087_1389364340991
 import blogImage from "@/assets/656362344_122211211874563087_4196795322582703577_n.jpg";
 import familyImage from "@/assets/654769258_122210283758563087_2939813014609345356_n.jpg";
 import stewardshipImage from "@/assets/657006556_122210283176563087_8555340491404548284_n.jpg";
+import newPrayerImage from "@/assets/630504160_122204748572563087_4954276977637673474_n.jpg";
 
 
 
@@ -41,7 +42,7 @@ const blogPosts = [
     author: "Deacon Samuel Asante",
     date: "Jan 08, 2026",
     category: "Testimony",
-    image: prayerImage,
+    image: newPrayerImage,
   },
   {
     id: 4,
