@@ -3,7 +3,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Calendar, MapPin, Clock, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-church.jpg";
+import newEventsImage from "@/assets/615301614_122200877756563087_4673069262446705519_n.jpg";
 
 const events = [
   {
@@ -40,7 +40,7 @@ export default function EventsPage() {
         <section className="pt-32 pb-20 bg-gradient-holy text-white relative">
           <div className="absolute inset-0">
             <img
-              src={heroImage}
+              src={newEventsImage}
               alt="Church sanctuary"
               className="w-full h-full object-cover"
             />
@@ -129,7 +129,7 @@ export default function EventsPage() {
         <section className="py-16 bg-background relative">
           <div className="absolute inset-0">
             <img
-              src={heroImage}
+              src={newEventsImage}
               alt="Church sanctuary"
               className="w-full h-full object-cover"
             />
