@@ -9,6 +9,9 @@ import heroImage from "@/assets/649416000_122208445154563087_2317423105924190548
 import prayerImage from "@/assets/7.jpeg";
 import youthImage from "@/assets/4.jpeg";
 import conventionImage from "@/assets/619910776_122202868574563087_1389364340991551083_n.jpg";
+import blogImage from "@/assets/656362344_122211211874563087_4196795322582703577_n.jpg";
+import familyImage from "@/assets/654769258_122210283758563087_2939813014609345356_n.jpg";
+import stewardshipImage from "@/assets/657006556_122210283176563087_8555340491404548284_n.jpg";
 
 
 
@@ -20,7 +23,7 @@ const blogPosts = [
     author: "Pastor James Mensah",
     date: "Jan 15, 2026",
     category: "Inspiration",
-    image: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&q=80&w=800",
+    image: blogImage,
   },
   {
     id: 2,
@@ -47,7 +50,7 @@ const blogPosts = [
     author: "Deaconess Martha Boateng",
     date: "Jan 05, 2026",
     category: "Family Life",
-    image: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=800",
+    image: familyImage,
   },
   {
     id: 5,
@@ -65,7 +68,7 @@ const blogPosts = [
     author: "Pastor James Mensah",
     date: "Dec 28, 2025",
     category: "Financial Wisdom",
-    image: "https://images.unsplash.com/photo-1454165205744-3b78555e5572?auto=format&fit=crop&q=80&w=800",
+    image: stewardshipImage,
   },
 ];
 

@@ -5,8 +5,8 @@ import { Users, Heart, Music, BookOpen, Globe, Mic, Baby, Briefcase } from "luci
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/546414627_122182576358563087_1189959514236409901_n.jpg";
 import musicImage from "@/assets/617650156_122201872118563087_4673335822186223448_n.jpg";
-import menImage from "@/assets/649209256_122208442994563087_3519845021812333563_n.jpg";
-import womenImage from "@/assets/615875304_122202142484563087_5863192403707978202_n.jpg";
+import menImage from "@/assets/657368753_122210284664563087_2214271510248921010_n.jpg";
+import womenImage from "@/assets/659811311_122211632234563087_1561581379347422049_n.jpg";
 import childrenImage from "@/assets/630903071_122204749082563087_148430488719588598_n.jpg";
 import mediaImage from "@/assets/616582907_122201867060563087_8134349422166194362_n.jpg";
 import youthImage from "@/assets/569060568_122188550120563087_4196041456379429423_n.jpg";

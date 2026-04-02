@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import heroImage from "@/assets/hero-church.jpg";
+import heroImage from "@/assets/661250895_122211433232563087_581843657709612721_n.jpg";
 
 export default function ContactPage() {
   const [form, setForm] = useState({
