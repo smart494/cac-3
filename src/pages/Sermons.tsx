@@ -4,7 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Play, BookOpen, Mic } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-church.jpg";
+import newSermonsImage from "@/assets/661985551_122211886112563087_7588133807795650327_n.jpg";
 
 export default function SermonsPage() {
   return (
@@ -12,11 +12,11 @@ export default function SermonsPage() {
       <Navbar />
       <main>
         {/* Hero Section */}
-        <section className="pt-32 pb-20 bg-gradient-holy text-white relative">
+        <section className="pt-20 pb-10 bg-gradient-holy text-white relative">
           <div className="absolute inset-0">
             <img
-              src={heroImage}
-              alt="Church sanctuary"
+              src={newSermonsImage}
+              alt="Video sermons hero"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-hero-overlay" />

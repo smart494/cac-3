@@ -6,7 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Play, Clock, User, Filter, Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-church.jpg";
+import heroImage from "@/assets/662279381_122212192880563087_251328527264398237_n.jpg";
 import Image from "@/assets/2.jpeg"
 
 const videoSermons = [
@@ -95,7 +95,7 @@ export default function VideoSermonsPage() {
             <img
               src={heroImage}
               alt="Church sanctuary"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover mb-2.5"
             />
             <div className="absolute inset-0 bg-hero-overlay" />
           </div>
@@ -228,7 +228,7 @@ export default function VideoSermonsPage() {
             <img
               src={heroImage}
               alt="Church sanctuary"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover mb-2.5"
             />
             <div className="absolute inset-0 bg-hero-overlay" />
           </div>
@@ -240,7 +240,7 @@ export default function VideoSermonsPage() {
               Access our collection of written sermons for deeper study.
             </p>
             <Button className="text-white border border-white bg-transparent" size="lg" asChild>
-              <Link to="/sermons/text">Browse Text Sermons</Link>
+              <Link to="/sermons">Browse Text Sermons</Link>
             </Button>
           </div>
         </section>

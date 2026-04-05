@@ -6,7 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { BookOpen, Clock, User, Download, Search, Filter, Mic, Play } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/hero-church.jpg";
+import heroImage from "@/assets/665967700_122211994334563087_8875697311439719326_n.jpg";
 
 const textSermons = [
   {
