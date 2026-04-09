@@ -6,7 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Play, Clock, User, Filter, Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/assets/662279381_122212192880563087_251328527264398237_n.jpg";
+import heroImage from "@/assets/661985551_122211886112563087_7588133807795650327_n.jpg";
 import Image from "@/assets/2.jpeg"
 
 const videoSermons = [
